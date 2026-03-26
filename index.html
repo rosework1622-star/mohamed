@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روابط التواصل الاجتماعي الملونة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #0b143a; /* خلفية نيلية عميقة */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+            padding: 30px;
+        }
+
+        .profile-image {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 15px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+        }
+
+        h2 {
+            margin-bottom: 30px;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .social-button {
+            display: flex;
+            align-items: center;
+            padding: 14px 25px;
+            text-decoration: none;
+            color: white;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .social-button i {
+            margin-left: 15px;
+            font-size: 22px;
+            width: 30px;
+        }
+
+        /* --- الألوان المخصصة لكل زر مع تأثير الإضاءة الناعمة --- */
+
+        /* واتساب - أخضر */
+        .whatsapp {
+            background-color: #25D366;
+        }
+        .whatsapp:hover {
+            box-shadow: 0 0 25px rgba(37, 211, 102, 0.7);
+            transform: scale(1.03);
+        }
+
+        /* فيسبوك - أزرق */
+        .facebook {
+            background-color: #1877F2;
+        }
+        .facebook:hover {
+            box-shadow: 0 0 25px rgba(24, 119, 242, 0.7);
+            transform: scale(1.03);
+        }
+
+        /* تيك توك - أسود */
+        .tiktok {
+            background-color: #010101;
+        }
+        .tiktok:hover {
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.3); /* إضاءة بيضاء ناعمة للأسود */
+            transform: scale(1.03);
+        }
+
+        /* انستقرام - أحمر */
+        .instagram {
+            background-color: #E1306C; /* أحمر مائل للوردي الخاص بانستقرام */
+        }
+        .instagram:hover {
+            box-shadow: 0 0 25px rgba(225, 48, 108, 0.7);
+            transform: scale(1.03);
+        }
+
+        /* تأثير عام عند الضغط */
+        .social-button:active {
+            transform: scale(0.98);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="h.jpg" alt="صورة شخصية" class="profile-image">
+        
+        <h2>تواصل معنا</h2>
+        
+        <div class="links-wrapper">
+            <a href="https://wa.me/7502348178" class="social-button whatsapp">
+                <i class="fab fa-whatsapp"></i> واتساب
+            </a>
+
+            <a href="https://www.facebook.com/zangin.wali.7" class="social-button facebook">
+                <i class="fab fa-facebook-f"></i> فيسبوك
+            </a>
+            <a href="https://www.instagram.com/zangin_wali?igsh=MTUzanN4NThuc3F6YQ%3D%3D" class="social-button instagram">
+                <i class="fab fa-instagram"></i> انستقرام
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
